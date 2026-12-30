@@ -31,7 +31,7 @@ p{margin:0 0 1em}
 .skip-link:focus{left:0}
 
 /* ---------------- sidebar ---------------- */
-.nav-toggle{position:absolute;opacity:0;pointer-events:none}
+.nav-toggle{display:none}
 .sidebar{position:fixed;top:0;bottom:0;left:0;width:var(--sidebar-w);
          background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);
          overflow-y:auto;z-index:60;padding:1.9rem 0 2rem;
@@ -294,11 +294,14 @@ main[dir="rtl"] .lede{font-size:1.15rem}
 
 /* ---------------- responsive ---------------- */
 @media (max-width:940px){
-  .topbar{display:flex}
+  .nav-toggle{display:block;position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+  .nav-toggle:focus-visible ~ .topbar .hamburger{outline:3px solid var(--cream)}
+  .topbar{display:flex;height:64px;z-index:90}
   .page{margin-left:0}
-  .sidebar{transform:translateX(-100%);transition:transform .22s ease;
+  .sidebar{top:64px;visibility:hidden;transform:translateX(-100%);
+           transition:transform .22s ease,visibility .22s;
            width:min(320px,86vw)}
-  .nav-toggle:checked ~ .sidebar{transform:none;z-index:80;
+  .nav-toggle:checked ~ .sidebar{visibility:visible;transform:none;z-index:80;
            box-shadow:0 0 44px rgba(12,40,80,.5)}
   .scrim{position:fixed;inset:0;background:rgba(12,40,80,.5);z-index:75}
   .nav-toggle:checked ~ .scrim{display:block}

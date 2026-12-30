@@ -13,21 +13,21 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show navigation menu" aria-controls="site-navigation">
 <header class="topbar">
-  <label for="nav-toggle" class="hamburger" aria-label="Open navigation menu">
+  <label for="nav-toggle" class="hamburger">
     <span></span><span></span><span></span>
   </label>
   <a class="topbar-brand" href="index.html"><img src="public/imunlogo.jpeg" alt="">IMUN&nbsp;’26</a>
 </header>
-  <nav class="sidebar" aria-label="Main navigation">
+  <nav id="site-navigation" class="sidebar" aria-label="Main navigation">
     <a class="sidebar-brand" href="index.html">
       <img src="public/imunlogo.jpeg" alt="">
       <span class="brand-title">IMUN&nbsp;’26</span>
       <span class="brand-sub">International Academy - Amman Model United Nations</span>
     </a>
     <ul class="nav-list">
-      <li><a class="active" href="index.html">Home</a></li>
+      <li><a class="active" aria-current="page" href="index.html">Home</a></li>
       <li><a href="team2.html">The Team</a></li>
       <li><a href="forums2.html">Committees</a>
       <ul class="sub-list">
@@ -53,7 +53,7 @@
       <li><a href="schedule.html">Schedule</a></li>
       <li><a href="downloads2.html">Downloads</a></li>
       <li><a href="sponsors.html">Sponsors</a></li>
-      <li><a href="register2.html">Register</a></li>
+      <li><a href="register2.html">Registration</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
@@ -65,9 +65,9 @@
   <div class="hero-inner">
     <img class="hero-emblem" src="public/imunlogo.jpeg" alt="IMUN ’26 logo">
     <h1 class="hero-sub">International Academy - Amman Model United Nations</h1>
-    <p class="hero-meta">September 2026 · Amman, Jordan</p>
+    <p class="hero-meta">Amman, Jordan · September 2026 · Site prototype</p>
     <div class="hero-cta">
-      <a class="btn btn-cream" href="register2.html">Register Now</a>
+      <a class="btn btn-cream" href="register2.html">Registration details</a>
       <a class="btn btn-ghost" href="forums2.html">Explore the Committees</a>
     </div>
   </div>
@@ -140,11 +140,10 @@
 
 <section class="section band-navy cta-band">
   <div class="section-inner">
-    <h2>Ready to take the floor?</h2>
-    <p>Registration for IMUN&nbsp;’26 is open to delegations and individual
-    delegates. Preparation starts with the guides.</p>
+    <h2>Preparing for a committee?</h2>
+    <p>Explore the registration steps for individuals and delegations, then find the guide for your committee.</p>
     <div class="btn-row">
-      <a class="btn btn-cream" href="register2.html">Register Now</a>
+      <a class="btn btn-cream" href="register2.html">Registration details</a>
       <a class="btn btn-ghost" href="guides.html">Delegate Guides</a>
     </div>
   </div>
@@ -153,10 +152,7 @@
 <section class="section">
   <div class="section-inner">
     <h2 class="ruled">Contact</h2>
-    <!-- TODO: confirm email address and Instagram handle -->
-    <p>Questions? Write to <a href="mailto:imun2026@iaa.edu.jo">imun2026@iaa.edu.jo</a> or find us on
-    Instagram at <strong>@imun.official</strong>. Full details are on the
-    <a href="contact.html">contact page</a>.</p>
+    <p>The <a href="contact.html">contact page</a> shows sample details for the conference team and venue.</p>
   </div>
 </section>
 
@@ -164,7 +160,7 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <p class="footer-brand">IMUN&nbsp;’26 · International Academy - Amman Model United Nations</p>
-    <p class="footer-links"><a href="register2.html">Register</a><a href="guides.html">Delegate Guides</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a></p>
+    <p class="footer-links"><a href="register2.html">Registration</a><a href="guides.html">Delegate Guides</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a></p>
     <p class="footer-copy">© 2026 IMUN — The International Academy, Amman. All rights reserved.</p>
   </div>
 </footer>

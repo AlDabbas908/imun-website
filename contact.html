@@ -13,14 +13,14 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Show navigation menu" aria-controls="site-navigation">
 <header class="topbar">
-  <label for="nav-toggle" class="hamburger" aria-label="Open navigation menu">
+  <label for="nav-toggle" class="hamburger">
     <span></span><span></span><span></span>
   </label>
   <a class="topbar-brand" href="index.html"><img src="public/imunlogo.jpeg" alt="">IMUN&nbsp;’26</a>
 </header>
-  <nav class="sidebar" aria-label="Main navigation">
+  <nav id="site-navigation" class="sidebar" aria-label="Main navigation">
     <a class="sidebar-brand" href="index.html">
       <img src="public/imunlogo.jpeg" alt="">
       <span class="brand-title">IMUN&nbsp;’26</span>
@@ -53,8 +53,8 @@
       <li><a href="schedule.html">Schedule</a></li>
       <li><a href="downloads2.html">Downloads</a></li>
       <li><a href="sponsors.html">Sponsors</a></li>
-      <li><a href="register2.html">Register</a></li>
-      <li><a class="active" href="contact.html">Contact</a></li>
+      <li><a href="register2.html">Registration</a></li>
+      <li><a class="active" aria-current="page" href="contact.html">Contact</a></li>
     </ul>
   </nav>
 <label class="scrim" for="nav-toggle" aria-hidden="true"></label>
@@ -64,7 +64,7 @@
   <div class="page-hero-inner">
     <p class="eyebrow">Get in Touch</p>
     <h1>Contact</h1>
-    <p class="lede">The Secretariat replies to every message.</p>
+    <p class="lede">This prototype uses sample contact details. Please confirm them with the school before getting in touch.</p>
   </div>
 </section>
 <section class="section">
@@ -74,7 +74,7 @@
       <article class="card">
         <h3>Email</h3>
         <p class="muted small">For registration, committees and general questions.</p>
-        <a href="mailto:imun2026@iaa.edu.jo">imun2026@iaa.edu.jo</a>
+        <p class="m-0">imun2026@iaa.edu.jo</p>
       </article>
       <article class="card">
         <h3>Instagram</h3>
@@ -94,7 +94,7 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <p class="footer-brand">IMUN&nbsp;’26 · International Academy - Amman Model United Nations</p>
-    <p class="footer-links"><a href="register2.html">Register</a><a href="guides.html">Delegate Guides</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a></p>
+    <p class="footer-links"><a href="register2.html">Registration</a><a href="guides.html">Delegate Guides</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a></p>
     <p class="footer-copy">© 2026 IMUN — The International Academy, Amman. All rights reserved.</p>
   </div>
 </footer>
